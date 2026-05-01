@@ -1,0 +1,99 @@
+# =========================
+# Node.js / Express
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+.tmp/
+.cache/
+
+# Coverage
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# =========================
+# PostgreSQL
+# =========================
+# Local database files (if any)
+*.sqlite
+*.sqlite3
+*.db
+
+# Dumps / backups
+*.sql
+*.dump
+
+# =========================
+# Railway-specific
+# =========================
+.railway/
+railway.json
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Misc
+# =========================
+*.pid
+*.seed
+*.tgz
+
+# Mac/Linux temp files
+*.out
+*.err
+
+# =========================
+# Optional: Docker
+# =========================
+.dockerignore
+
+# =========================
+# Optional: Logs & temp
+# =========================
+tmp/
+temp/
+
+# =========================
+# Optional: Uploads
+# =========================
+uploads/
+public/uploads/
+
+# =========================
+# Optional: Secrets / Keys
+# =========================
+*.pem
+*.key
+*.crt
+
+# =========================
+# Optional: Test artifacts
+# =========================
+jest-cache/

@@ -1,0 +1,9 @@
+node_modules
+.npm-cache
+.railway-home
+.railway-cache
+.env
+backend/.env
+.DS_Store
+npm-debug.log*
+coverage
